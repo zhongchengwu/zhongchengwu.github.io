@@ -94,4 +94,4 @@ My research interests include high-dimensional image processing, image fusion, t
 
 # Academic Activities
 
-- <b>Reviewer</b>: NeurIPS/CVPR/ECCV, IEEE TIP/TGRS/SPL/GRSL, Information Fusion, Pattern Recognition, Signal Processing, etc.
+- <b>Reviewer</b>: NeurIPS/CVPR/ECCV, IEEE TIP/TSP/TGRS/TVT/SPL/GRSL, Information Fusion, Pattern Recognition, Signal Processing, etc.

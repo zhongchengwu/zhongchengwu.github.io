@@ -20,21 +20,28 @@ redirect_from:
 
 I am an Assistant Professor with the School of Instrument Science and Opto-electronics Engineering, [Hefei University of Technology](https://www.hfut.edu.cn/) (HFUT), Hefei, China, working in the [Multi-modal Information Fusion and Perception](https://yuliu316316.github.io/GROUP.html) (MIFP) research group.
 
-In 2025, I received the Ph.D. degree in Mathematics, advised by Prof. [Ting-Zhu Huang](http://www.math.uestc.edu.cn/info/1081/2041.htm) and co-advised by Prof. [Liang-Jiang Deng](https://liangjiandeng.github.io/), from the School of Mathematical Sciences, [University of Electronic Science and Technology of China](https://www.uestc.edu.cn/) (UESTC), Chengdu, China.
+In 2025, I received the Ph.D. degree in Mathematics, advised by Prof. [Ting-Zhu Huang](https://www.math.uestc.edu.cn/info/1183/5808.htm) and co-advised by Prof. [Liang-Jian Deng](https://liangjiandeng.github.io/), from the School of Mathematical Sciences, [University of Electronic Science and Technology of China](https://www.uestc.edu.cn/) (UESTC), Chengdu, China.
 
-From Sep. 2023 to Sep. 2024, I was a visiting Ph.D. student at the Institute of Methodologies for Environmental Analysis (IMAA), [National Research Council](https://www.cnr.it/en) (CNR), Italy, working there with Prof. [Gemine Vivone](https://sites.google.com/site/vivonegemine), funded by the China Scholarship Council.
+From Sep. 2023 to Sep. 2024, I was a visiting Ph.D. student at the Institute of Methodologies for Environmental Analysis (IMAA), [National Research Council](https://www.cnr.it/en) (CNR), Italy, working there with Dr. [Gemine Vivone](https://sites.google.com/site/vivonegemine) (IEEE Fellow), funded by the China Scholarship Council.
 
 My research interests include high-dimensional image processing, image fusion, trustworthy machine learning, tensor modeling and computing.
 
 <b>E-mail</b>: <b><wuzhch97@163.com></b>; <b><zhongcheng.wu@hfut.edu.cn></b> &emsp; [<b>Google Scholar</b>](https://scholar.google.com/citations?user=8bOvaUcAAAAJ)&emsp; [<b>中文主页</b>](http://faculty.hfut.edu.cn/zhongchengwu/zh_CN/index.htm)
 
-# News 
-- 2026.04: &nbsp;One paper is accepted by <b>*IEEE TIP*</b>.
-- 2026.02: &nbsp;One paper is accepted by <b>*CVPR 2026*</b>.
-- 2025.07: &nbsp;One paper is accepted by <b>*Journal of Scientific Computing*</b>.
+# News
+- 2026.12: &nbsp;One paper accepted at <b>*ICLR 2027*</b> and two at <b>*AAAI 2027*</b> (<b>both Oral</b>).
+- 2026.04: &nbsp;One paper accepted by <b>*IEEE TIP*</b>.
+- 2026.02: &nbsp;One paper accepted at <b>*CVPR 2026*</b>.
 
 # Publications 
 (<b>Note</b>: \* indicates the corresponding author.)
+
+## 2027
+- Yu Shi, Qianqian Li, Zengyi Yang, <b>Zhong-Cheng Wu</b>, Huafeng Li, Yu Liu\*, "Rethinking Task-Oriented Image Fusion as Probabilistic Inference", *ICLR*, 2027.
+
+- Qianqian Li, Yu Shi, <b>Zhong-Cheng Wu</b>, Juan Cheng, Huafeng Li, Yu Liu\*, "Who Gets the Gradient? Nash Bargaining in Gradient Space for Downstream Task-Guided Infrared-Visible Image Fusion", *AAAI*, 2027 (Oral).
+
+- Yu Shi, Qianqian Li, <b>Zhong-Cheng Wu</b>, Juan Cheng, Huafeng Li, Yu Liu\*, "Stronger Competition, Better Fusion", *AAAI*, 2027 (Oral).
 
 ## 2026
 
@@ -60,9 +67,9 @@ My research interests include high-dimensional image processing, image fusion, t
 
 - <b>Zhong-Cheng Wu</b>, Ting-Zhu Huang\*, Liang-Jian Deng\*, Gemine Vivone, "A Framelet Sparse Reconstruction Method for Pansharpening with Guaranteed Convergence", *Inverse Problems and Imaging*, 2023. [[PDF](https://zhongchengwu.github.io/papers/ncfsrm_ipi2023.pdf)] [[Code](https://github.com/zhongchengwu/code_ncFSRM)]
 
-- Hong-Xia Dou, <b>Zhong-Cheng Wu\*</b>, Yu-Wei Zhuo, Liang-Jian Deng, Gemine Vivone, "Dynamical Fusion Model with Joint Variational and Deep Priors for Hyperspectral Image Super-resolution", *IEEE Geoscience and Remote Sensing Letters*, 2023.
+- Hong-Xia Dou, <b>Zhong-Cheng Wu\*</b>, Yu-Wei Zhuo, Liang-Jian Deng, Gemine Vivone, "Dynamical Fusion Model with Joint Variational and Deep Priors for Hyperspectral Image Super-Resolution", *IEEE Geoscience and Remote Sensing Letters*, 2023.
 
-- Rui Wen, Liang-Jian Deng\*, <b>Zhong-Cheng Wu</b>, Xiao Wu,  Gemine Vivone, "A Novel Spatial Fidelity with Learnable Nonlinear Mapping for Panchromatic Sharpening", *IEEE Transactions on Geoscience and Remote Sensing*, 2023. [[PDF](https://liangjiandeng.github.io/papers/2023/wen-tgrs2023.pdf)] [[Code](https://github.com/liangjiandeng/-LNM-PS)]
+- Rui Wen, Liang-Jian Deng\*, <b>Zhong-Cheng Wu</b>, Xiao Wu, Gemine Vivone, "A Novel Spatial Fidelity with Learnable Nonlinear Mapping for Panchromatic Sharpening", *IEEE Transactions on Geoscience and Remote Sensing*, 2023. [[PDF](https://liangjiandeng.github.io/papers/2023/wen-tgrs2023.pdf)] [[Code](https://github.com/liangjiandeng/-LNM-PS)]
 
 - Jin-Liang Xiao, Ting-Zhu Huang\*, Liang-Jian Deng\*, <b>Zhong-Cheng Wu</b>, Xiao Wu, Gemine Vivone, "Variational Pansharpening Based on Coefficient Estimation with Nonlocal Regression", *IEEE Transactions on Geoscience and Remote Sensing*, 2023. [[Code](https://github.com/Jin-liangXiao/SFNLR)]
 

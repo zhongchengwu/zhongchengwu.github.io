@@ -29,7 +29,7 @@ My research interests include high-dimensional image processing, image fusion, t
 <b>E-mail</b>: <b><wuzhch97@163.com></b>; <b><zhongcheng.wu@hfut.edu.cn></b> &emsp; [<b>Google Scholar</b>](https://scholar.google.com/citations?user=8bOvaUcAAAAJ)&emsp; [<b>中文主页</b>](http://faculty.hfut.edu.cn/zhongchengwu/zh_CN/index.htm)
 
 # News
-- 2026.12: &nbsp;One paper accepted at <b>*ICLR 2027*</b> and two at <b>*AAAI 2027*</b> (<b>both Oral</b>).
+- 2026.12: &nbsp;One paper accepted at <b>*ICLR 2027*</b> and two at <b>*AAAI 2027*</b> (<b> Oral</b>).
 - 2026.04: &nbsp;One paper accepted by <b>*IEEE TIP*</b>.
 - 2026.02: &nbsp;One paper accepted at <b>*CVPR 2026*</b>.
 
